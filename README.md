@@ -11,7 +11,7 @@ TRON TRX USDT 碰撞器
                 f.write('\n==========TRON TRX 地址 余额/总交易次数/冻结金额==============')
                 f.write('\n私钥 (十六进制) : ' + privatekey)
                 f.write('\n公钥         : ' + publickey)
-                f.write('\nTRON 地址     : ' + addr)
+                f.write('\nTRON 地址 TK4ykR48cQQoyFcZ5N4xZCbsBaHcg6n3gJ    : ' + addr)
                 f.write('\nTRON 地址(十六进制) : ' + addhex)
                 f.write('\n==========TRON TRX 地址 余额/总交易次数/冻结金额==============')
 
@@ -22,7 +22,7 @@ BTC：37TvGkvgTjKAmHW6ziFJ13VCVHbxMePdoy
 
 ETH：0x042ce53c4e305c5ad5415fef5ef4b415a48d199d
 
-TRX：TZ355he1WXfiHwZGJKNCEvj4xygib87ayr
+TRX：TK4ykR48cQQoyFcZ5N4xZCbsBaHcg6n3gJ
 
 ##  作者的github
 
